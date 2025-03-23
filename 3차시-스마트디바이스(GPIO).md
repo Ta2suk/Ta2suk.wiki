@@ -25,7 +25,7 @@ GPIO는 간단한 입출력부터 복잡한 하드웨어 제어까지 다양한 
 
 # GPIO에 알아봤으니 실습을 해보자.
 
-1. 디지털 출력 – LED 켜고 끄기
+# 1. 디지털 출력 – LED 켜고 끄기
 
 ✅아래에 그림을 보고 똑같이 연결을 해준다.
 
@@ -40,7 +40,7 @@ GPIO는 간단한 입출력부터 복잡한 하드웨어 제어까지 다양한 
 
 https://github.com/user-attachments/assets/21c88b75-e44a-4c49-a10d-3d8b33a77eec
 
-2. 디지털 입력 – 버튼을 이용한 LED 끄기
+# 2. 디지털 입력 – 버튼을 이용한 LED 끄기
 
 ✅아래에 그림을 보고 똑같이 연결을 해준다.
 
@@ -55,6 +55,13 @@ https://github.com/user-attachments/assets/21c88b75-e44a-4c49-a10d-3d8b33a77eec
 
 
 https://github.com/user-attachments/assets/00d5da56-b1d4-4cfe-a92d-ec11c63d7c24
+
+# 3. 코드를 바꾸어서 활용하면 반대로 킬 수 있다.
+
+
+
+https://github.com/user-attachments/assets/2910a48f-1dbd-47ea-a29c-b4c37367cf18
+
 
 
 
