@@ -32,10 +32,14 @@ GPIO는 간단한 입출력부터 복잡한 하드웨어 제어까지 다양한 
 ![image](https://github.com/user-attachments/assets/d5803897-d06d-4460-9feb-51fd26d9f689)
 
 ✅그 후 아래에 있는 코드를 입력해주면
+
 ![image](https://github.com/user-attachments/assets/b81e2d01-5d4d-457c-a3f5-e03660f0e81c)
 
 ✅이러한 결과가 나오게 된다.
-Uploading KakaoTalk_20250323_092527160.mp4…
+
+
+https://github.com/user-attachments/assets/21c88b75-e44a-4c49-a10d-3d8b33a77eec
+
 
 
 
