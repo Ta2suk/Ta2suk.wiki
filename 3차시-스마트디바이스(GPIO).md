@@ -28,6 +28,7 @@ GPIO는 간단한 입출력부터 복잡한 하드웨어 제어까지 다양한 
 1. 디지털 출력 – LED 켜고 끄기
 
 ✅아래에 그림을 보고 똑같이 연결을 해준다.
+
 ![image](https://github.com/user-attachments/assets/d5803897-d06d-4460-9feb-51fd26d9f689)
 
 ✅그 후 아래에 있는 코드를 입력해주면
