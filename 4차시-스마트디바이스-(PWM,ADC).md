@@ -44,15 +44,15 @@ ADC는 아날로그 신호(연속적인 값)를 디지털 신호(이산적인 �
 ## 결론
 ADC는 실제 아날로그 신호를 디지털로 변환하여 컴퓨터나 전자기기가 처리할 수 있도록 하는 필수적인 장치이며, 오디오, 센서 데이터, 영상 처리 등 다양한 분야에서 사용되며, 해상도와 샘플링 속도가 중요한 성능 요소로 작용한다.
 
-# 실습을 한번 해보자
-## PWM의 실습을 해보자
+# PMW와 ADC의 정의를 알아봤으니 실습을 한번 해보자!
+## PWM의 코드값, 실행결과이다.
 
 ![image](https://github.com/user-attachments/assets/0a9b7af1-c12a-40ee-9070-a3d58f931db2)
 
 
 https://github.com/user-attachments/assets/b4ef8931-8e74-4eee-b634-a3bbf63e4125
 
-## ADC의 실습을 해보자
+## ADC의 코드값, 실행결과이다. 
 
 ![image](https://github.com/user-attachments/assets/48b83b87-7199-4ae5-8b56-b53b9e8c085f)
 
