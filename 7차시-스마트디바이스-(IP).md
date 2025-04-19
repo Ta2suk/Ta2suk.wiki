@@ -63,8 +63,8 @@ https://github.com/user-attachments/assets/f96557d9-dfcd-4ac5-bf59-a6b520391ee3
 #include <DHT.h>
 
 // 실습 환경의 WIFI아이디와 비밀번호로 수정하세요.
-const char* ssid = "iPhone03";
-const char* password = "jy_031024";
+const char* ssid = "iPhone10";
+const char* password = "taesuk1012";
 
 #define DHTPIN 18     // DHT 센서에 연결된 디지털 핀
 
