@@ -62,8 +62,8 @@ https://github.com/user-attachments/assets/f96557d9-dfcd-4ac5-bf59-a6b520391ee3
 #include <DHT.h>
 
 // Wi-Fi 정보 입력
-const char* ssid = "iPhone034";
-const char* password = "65432109";
+const char* ssid = "Iphone1012";
+const char* password = "taesuk1012";
 
 // DHT 센서 설정
 #define DHTPIN 18
