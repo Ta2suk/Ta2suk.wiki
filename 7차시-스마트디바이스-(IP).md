@@ -52,6 +52,95 @@ void loop() {
 
 https://github.com/user-attachments/assets/f96557d9-dfcd-4ac5-bf59-a6b520391ee3
 
+# Text Mode
+* ✅실습코드
+```cpp
+#include <WiFi.h>
+#include <AsyncTCP.h>
+#include <ESPAsyncWebServer.h>
+#include <Adafruit_Sensor.h>
+#include <DHT.h>
+
+// Wi-Fi 정보 입력
+const char* ssid = "iPhone034";
+const char* password = "65432109";
+
+// DHT 센서 설정
+#define DHTPIN 18
+#define DHTTYPE DHT11
+DHT dht(DHTPIN, DHTTYPE);
+
+// 웹서버 객체 생성
+AsyncWebServer server(80);
+
+// 온도 읽기 함수
+String readDHTTemperature() {
+  float t = dht.readTemperature();
+  if (isnan(t)) {
+    Serial.println("온도 읽기 실패");
+    return "--";
+  } else {
+    Serial.print("온도: ");
+    Serial.println(t);
+    return String(t);
+  }
+}
+
+// 습도 읽기 함수
+String readDHTHumidity() {
+  float h = dht.readHumidity();
+  if (isnan(h)) {
+    Serial.println("습도 읽기 실패");
+    return "--";
+  } else {
+    Serial.print("습도: ");
+    Serial.println(h);
+    return String(h);
+  }
+}
+
+void setup() {
+  Serial.begin(115200);
+  dht.begin();
+
+  // Wi-Fi 연결
+  Serial.print("Wi-Fi 연결 중: ");
+  Serial.println(ssid);
+  WiFi.begin(ssid, password);
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(1000);
+    Serial.print(".");
+  }
+  Serial.println("\nWi-Fi 연결됨. IP 주소:");
+  Serial.println(WiFi.localIP());
+
+  // 루트 페이지: 텍스트로 온습도 정보 출력
+  server.on("/", HTTP_GET, [](AsyncWebServerRequest *request){
+    String msg = "=== ESP32 온습도 정보 ===\n";
+    msg += "온도: " + readDHTTemperature() + " °C\n";
+    msg += "습도: " + readDHTHumidity() + " %\n";
+    msg += "\n개별 확인: /temperature 또는 /humidity";
+    request->send(200, "text/plain; charset=utf-8", msg);
+  });
+
+  // 온도 전용 요청 처리
+  server.on("/temperature", HTTP_GET, [](AsyncWebServerRequest *request){
+    request->send(200, "text/plain; charset=utf-8", readDHTTemperature());
+  });
+
+  // 습도 전용 요청 처리
+  server.on("/humidity", HTTP_GET, [](AsyncWebServerRequest *request){
+    request->send(200, "text/plain; charset=utf-8", readDHTHumidity());
+  });
+
+  server.begin();
+}
+
+void loop() {
+  // 비동기 웹서버: loop 비워둠
+}
+```
+
 # Html IP 주소 들어가기
 * 실습 코드
 
