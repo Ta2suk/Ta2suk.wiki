@@ -32,7 +32,7 @@
 
 # 실습
 
-## 1. 초음파 센서 측
+## 1. 초음파 센서 측정
 * 코드값
 ```cpp
 const int trigPin = 12;  // 초음파 센서의 트리거 핀
@@ -313,6 +313,9 @@ void reconnect(){
 https://github.com/user-attachments/assets/a66927b9-ed39-40d3-8314-eddeec545b5e
 
 
+## 느낀점
 
+초음파센서 실습을 해보면서 데이터 송수신 하는 것을 직접 경험 해볼 수 있어서 좋았고, 
+Iot의 구조를 깊이 이해 할 수 있게 되어 좋은 경험이 되었다.
 
 
