@@ -32,6 +32,8 @@
 
 # 실습
 
+## 1. 초음파 센서 측
+* 코드값
 ```cpp
 const int trigPin = 12;  // 초음파 센서의 트리거 핀
 const int echoPin = 14;  // 초음파 센서의 에코 핀
