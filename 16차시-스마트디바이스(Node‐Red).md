@@ -37,8 +37,4 @@
 ![image](https://github.com/user-attachments/assets/8e74a5c6-455f-4657-8092-07eb67ca8688)
 
 ## 숫자 덧셈 실습
-![image](https://github.com/user-attachments/assets/1db877ee-9251-4d75-9bbd-5b02eb675343)
-
-![image](https://github.com/user-attachments/assets/8342b7cf-c6c3-4146-838f-0ad646eef31a)
-
 ![image](https://github.com/user-attachments/assets/857b137a-bae7-449f-93cf-eae049f031cb)
